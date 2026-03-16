@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Shafieul 👋
 
-<!--
-**Shafieulhussain/Shafieulhussain** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔧 Software Engineer | Backend & Cloud | Java · Python · AWS
+🤖 Built: LLM-Powered Log Anomaly Detector
+📍 Orlando, FL | Open to SDE & Data Engineering roles
 
-Here are some ideas to get you started:
+## 🛠 Tech Stack
+Java · Python · Spring Boot · AWS · Kafka · Docker · Kubernetes
+scikit-learn · LangChain · OpenAI API · PostgreSQL · Redis
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📌 Featured Projects
+- 🔍 [LLM Log Anomaly Detector](https://github.com/Shafieulhussain/Shafieul)
+- ⚡ Rate Limiter Service *(coming soon)*
+- 📊 Distributed Resource Monitor *(coming soon)*
+
+## 🌐 Portfolio
+👉 https://Shafieulhussain.github.io
+
+## 📫 Reach me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin)](https://linkedin.com/in/shafieul)
+[![Email](https://img.shields.io/badge/Email-red?logo=gmail)](mailto:shafieulhussain.sh@gmail.com)
