@@ -9,9 +9,9 @@ Java · Python · Spring Boot · AWS · Kafka · Docker · Kubernetes
 scikit-learn · LangChain · OpenAI API · PostgreSQL · Redis
 
 ## 📌 Featured Projects
-- 🔍 [LLM Log Anomaly Detector](https://github.com/Shafieulhussain/Shafieul)
-- ⚡ Rate Limiter Service *(coming soon)*
-- 📊 Distributed Resource Monitor *(coming soon)*
+- 🔍 [LLM Log Anomaly Detector](https://github.com/Shafieulhussain/llm-log-anomaly-detector)
+- ⚡ [Rate Limiter Service](https://github.com/Shafieulhussain/rate-limiter-service)
+- 📊 [Distributed Resource Monitor](https://github.com/Shafieulhussain/distributed-resource-monitor)
 
 ## 🌐 Portfolio
 👉 https://Shafieulhussain.github.io
